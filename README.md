@@ -1,4 +1,4 @@
-# Hi there, I'm PiereLucas (Julian Huch)! 👋
+# Hi there, I'm Julian Huch (pierelucas)👋
 
 A passionate programmer, security enthusiast, and digital explorer from Germany.
 
